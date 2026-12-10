@@ -398,6 +398,9 @@ a.card:hover,button.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px
 .remrow{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.remrow:last-child{border:0}.remrow .ic{width:44px;height:44px;flex:none;border-radius:10px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:22px}.remrow p{margin:4px 0 10px;font-size:15px}
 .top{padding-top:max(10px,env(safe-area-inset-top))}
 .installc{margin-top:16px;border-left:4px solid var(--red)}.installc .btn{margin-top:8px}
+.themeb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:grid;place-items:center;flex:none}.themeb:hover{border-color:var(--red)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:440px){.top .mbrand .mbt{display:none}.top{gap:8px}.themeb{width:36px;height:36px}}
 </style>
 </head>
 <body>
@@ -409,7 +412,8 @@ a.card:hover,button.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px
  </aside>
  <div class="main">
   <header class="top">
-   <div class="mbrand"><span class="seal">中</span>Mandarin A2</div>
+   <div class="mbrand"><span class="seal">中</span><span class="mbt">Mandarin A2</span></div>
+   <button class="themeb" id="themeb" data-act="theme" aria-label="Changer de thème"></button>
    <div class="pill" title="Série de jours"><span class="k" style="background:var(--red)">火</span><span id="streak">0</span><span class="lbl mute">jours</span></div>
    <div class="pill" title="XP total"><span class="k" style="background:var(--gold);color:#2a1d00">分</span><span id="xp">0</span><span class="lbl mute">XP</span></div>
    <div class="pill" title="Niveau"><span class="k" style="background:var(--ink);color:var(--bg)">级</span><span id="lvl">1</span></div>
